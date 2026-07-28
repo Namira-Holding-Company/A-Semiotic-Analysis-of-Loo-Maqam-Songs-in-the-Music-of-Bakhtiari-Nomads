@@ -50,7 +50,7 @@ Bakhtiari Nomads, Loo Maqam, Semiotics, Saussure, Peirce, MAXQDA, Oral Culture, 
 
 ---
 
-### 📈 Frequency of Signs
+### Frequency of Signs
 
 - **Nature:** 68%
 - **Social Relations:** 25%
@@ -58,7 +58,7 @@ Bakhtiari Nomads, Loo Maqam, Semiotics, Saussure, Peirce, MAXQDA, Oral Culture, 
 
 ---
 
-## 🤝 How to Cite
+## How to Cite
 
 > Haleh Ghoorchian. (2026). *A Semiotic Analysis of "Loo" Maqam Songs in the Music of Bakhtiari Nomads: A Peircean-Saussurean Approach*. Nebešt Foundation. Zenodo. [https://doi.org/10.5281/zenodo.21567440]
 
