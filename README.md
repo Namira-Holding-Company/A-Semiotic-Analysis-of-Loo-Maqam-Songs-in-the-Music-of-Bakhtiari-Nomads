@@ -23,7 +23,7 @@ Bakhtiari Nomads, Loo Maqam, Semiotics, Saussure, Peirce, MAXQDA, Oral Culture, 
 **Title** | A Semiotic Analysis of "Loo" Maqam Songs in the Music of Bakhtiari Nomads |
 **Approach** | Peircean-Saussurean Semiotics |
 **Methodology** | Systematic Review + MAXQDA Coding |
-**Author** | Haleh Ghoorchian
+**Author** | Haleh Ghoorchian |
 **Publisher** | Nebešt Foundation |
 **License** | CC BY-NC 4.0 |
 
@@ -44,7 +44,6 @@ Bakhtiari Nomads, Loo Maqam, Semiotics, Saussure, Peirce, MAXQDA, Oral Culture, 
 
 ## Key Findings
 
-| Layer | Type | Description |
 | **Iconic** | Sonic Imitation | Recreates the sense of presence in nature |
 | **Indexical** | Causal Connection | Gives meaning to nomadic life through migration and seasons |
 | **Symbolic** | Cultural Sign | Words like mountain, shepherd, and tribe become symbols of endurance, responsibility, and solidarity |
