@@ -31,7 +31,7 @@ Bakhtiari Nomads, Loo Maqam, Semiotics, Saussure, Peirce, MAXQDA, Oral Culture, 
 
 ## Links
 
-- [Read on Zenodo](https://doi.org/10.5281/zenodo.21567440)
+- [Read on Zenodo](https://doi.org/10.5281/zenodo.20946061)
 - [View on Nebešt](https://namiraholdingcompany.com/brands-nebest-foundation-bakhtiari-loo-magham/)
   
 ---
@@ -60,7 +60,7 @@ Bakhtiari Nomads, Loo Maqam, Semiotics, Saussure, Peirce, MAXQDA, Oral Culture, 
 
 ## How to Cite
 
-> Haleh Ghoorchian. (2026). *A Semiotic Analysis of "Loo" Maqam Songs in the Music of Bakhtiari Nomads: A Peircean-Saussurean Approach*. Nebešt Foundation. Zenodo. [https://doi.org/10.5281/zenodo.21567440]
+> Haleh Ghoorchian. (2026). *A Semiotic Analysis of "Loo" Maqam Songs in the Music of Bakhtiari Nomads: A Peircean-Saussurean Approach*. Nebešt Foundation. Zenodo. [![DOI](https://zenodo.org/badge/DOI/https://doi.org/10.5281/zenodo.20946061.svg)](https://doi.org/https://doi.org/10.5281/zenodo.20946061)
 
 ---
 
