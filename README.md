@@ -32,7 +32,7 @@ Bakhtiari Nomads, Loo Maqam, Semiotics, Saussure, Peirce, MAXQDA, Oral Culture, 
 ## Links
 
 - [Read on Zenodo](https://doi.org/10.5281/zenodo.20946061)
-- [View on Nebešt](https://namiraholdingcompany.com/brands-nebest-foundation-bakhtiari-loo-magham/)
+- [View on Nebešt](https://namiraholdingcompany.com/brands/nebest-foundation/bakhtiari-loo-magham/)
   
 ---
 
